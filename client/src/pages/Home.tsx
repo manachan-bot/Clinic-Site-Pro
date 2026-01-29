@@ -42,15 +42,15 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="flex flex-col sm:flex-row gap-4"
+                className="flex flex-col sm:flex-row gap-5"
               >
                 <Link href="/contact">
-                  <Button size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white border-primary">
-                    Book Appointment <ArrowRight className="ml-2 w-4 h-4" />
+                  <Button size="lg" className="w-full sm:w-auto btn-primary-gradient rounded-full px-8 h-14 text-lg font-bold">
+                    Book Appointment <ArrowRight className="ml-2 w-5 h-5" />
                   </Button>
                 </Link>
                 <Link href="/services">
-                  <Button variant="outline" size="lg" className="w-full sm:w-auto text-white border-white/20 hover:bg-white/10 backdrop-blur-sm">
+                  <Button variant="outline" size="lg" className="w-full sm:w-auto rounded-full px-8 h-14 text-lg font-bold text-white border-white/30 hover:bg-white/10 backdrop-blur-md transition-all duration-300">
                     View Services
                   </Button>
                 </Link>

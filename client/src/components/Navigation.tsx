@@ -30,33 +30,33 @@ export function Navigation() {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled ? "bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-sm py-3" : "bg-transparent py-5"
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
+        isScrolled ? "nav-glass py-2" : "bg-transparent py-6"
       )}
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 group z-50 relative">
-            <div className="bg-primary text-white p-2 rounded-lg group-hover:bg-secondary transition-colors duration-300">
+          <Link href="/" className="flex items-center gap-3 group z-50 relative">
+            <div className="bg-primary text-white p-2.5 rounded-2xl group-hover:bg-secondary transition-all duration-500 shadow-lg shadow-primary/20 group-hover:shadow-secondary/20 group-hover:rotate-6">
               <Stethoscope className="w-6 h-6" />
             </div>
             <span className={cn(
-              "text-xl font-heading font-bold tracking-tight transition-colors",
+              "text-2xl font-heading font-bold tracking-tight transition-colors duration-300",
               isScrolled ? "text-slate-900 dark:text-white" : "text-slate-900 dark:text-white" 
             )}>
-              MediCare<span className="text-secondary">Plus</span>
+              MediCare<span className="text-primary group-hover:text-secondary transition-colors duration-300">Plus</span>
             </span>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-10">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "text-sm font-semibold transition-colors hover:text-primary relative",
-                  location === link.href ? "text-primary" : "text-slate-600 dark:text-slate-300"
+                  "text-[15px] font-semibold transition-all duration-300 hover:text-primary relative py-1",
+                  location === link.href ? "text-primary" : "text-slate-600 dark:text-slate-400"
                 )}
               >
                 {link.label}
@@ -64,14 +64,15 @@ export function Navigation() {
                   <motion.div
                     layoutId="underline"
                     className="absolute -bottom-1 left-0 right-0 h-0.5 bg-primary rounded-full"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
               </Link>
             ))}
-            <div className="flex items-center gap-2 ml-4">
+            <div className="flex items-center gap-4 ml-6 pl-6 border-l border-slate-200 dark:border-slate-800">
               <ThemeToggle />
               <Link href="/contact">
-                <Button size="sm">Book Appointment</Button>
+                <Button className="btn-primary-gradient rounded-full px-7 font-bold">Book Appointment</Button>
               </Link>
             </div>
           </nav>

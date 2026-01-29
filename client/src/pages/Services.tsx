@@ -1,6 +1,6 @@
 import { MainLayout } from "@/layout/MainLayout";
 import { motion, AnimatePresence } from "framer-motion";
-import { Stethoscope, Brain, Baby, Bone, Eye, Pill, X } from "lucide-react";
+import { Stethoscope, Brain, Baby, Bone, Eye, Pill, X, ArrowRight } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 
@@ -121,9 +121,9 @@ export default function Services() {
                 </p>
                 <button 
                   onClick={() => setSelectedService(service)}
-                  className="text-primary dark:text-blue-400 font-semibold text-sm hover:underline"
+                  className="inline-flex items-center gap-2 text-primary dark:text-blue-400 font-bold text-sm hover:gap-3 transition-all group/btn"
                 >
-                  Learn more &rarr;
+                  Learn more <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
                 </button>
               </motion.div>
             ))}
