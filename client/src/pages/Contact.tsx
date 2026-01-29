@@ -86,13 +86,18 @@ export default function Contact() {
                 </div>
               </div>
 
-              {/* Map Placeholder */}
-              <div className="bg-slate-200 rounded-3xl h-[400px] w-full flex items-center justify-center relative overflow-hidden group">
-                 <div className="absolute inset-0 bg-slate-300 animate-pulse"></div>
-                 <span className="relative z-10 font-bold text-slate-500 text-xl flex items-center gap-2">
-                   <MapPin className="w-6 h-6" /> Google Maps Integration
-                 </span>
-                 {/* In a real app, embed Google Maps iframe here */}
+              {/* Map View */}
+              <div className="bg-slate-200 rounded-3xl h-[400px] w-full relative overflow-hidden group">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12648.749506660145!2d-122.4194155!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050fa5!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1706512345678!5m2!1sen!2sus" 
+                  width="100%" 
+                  height="100%" 
+                  style={{ border: 0 }} 
+                  allowFullScreen={true} 
+                  loading="lazy" 
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Clinic Location"
+                ></iframe>
               </div>
             </div>
 
