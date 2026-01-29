@@ -3,28 +3,29 @@ import { Stethoscope, Facebook, Twitter, Instagram, Linkedin, MapPin, Phone, Mai
 
 export function Footer() {
   return (
-    <footer className="bg-slate-900 text-slate-300 py-16">
+    <footer className="bg-slate-900 dark:bg-slate-950 text-slate-300 py-20 border-t border-slate-800 dark:border-slate-900">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           
           {/* Brand */}
-          <div className="space-y-4">
-            <div className="flex items-center gap-2 text-white">
-              <div className="bg-primary p-2 rounded-lg">
-                <Stethoscope className="w-5 h-5" />
+          <div className="space-y-6">
+            <div className="flex items-center gap-3 text-white">
+              <div className="bg-primary p-2.5 rounded-2xl shadow-lg shadow-primary/20">
+                <Stethoscope className="w-6 h-6" />
               </div>
-              <span className="text-xl font-heading font-bold">
-                MediCare<span className="text-secondary">Plus</span>
+              <span className="text-2xl font-heading font-bold tracking-tight">
+                MediCare<span className="text-primary">Plus</span>
               </span>
             </div>
-            <p className="text-sm leading-relaxed text-slate-400">
-              Providing world-class healthcare with a compassionate touch. Our team of specialists is dedicated to your well-being.
+            <p className="text-sm leading-relaxed text-slate-400 max-w-xs">
+              Providing world-class healthcare with a compassionate touch. Our team of specialists is dedicated to your well-being since 1995.
             </p>
             <div className="flex gap-4 pt-2">
-              <a href="#" className="hover:text-primary transition-colors"><Facebook className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-primary transition-colors"><Twitter className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-primary transition-colors"><Instagram className="w-5 h-5" /></a>
-              <a href="#" className="hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
+              {[Facebook, Twitter, Instagram, Linkedin].map((Icon, i) => (
+                <a key={i} href="#" className="w-10 h-10 rounded-full bg-slate-800 dark:bg-slate-900 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300">
+                  <Icon className="w-5 h-5" />
+                </a>
+              ))}
             </div>
           </div>
 

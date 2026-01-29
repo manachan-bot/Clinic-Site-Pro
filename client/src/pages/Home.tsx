@@ -108,41 +108,44 @@ export default function Home() {
       </section>
 
       {/* Features Grid */}
-      <section className="py-20 bg-slate-50 dark:bg-slate-950">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4 text-slate-900 dark:text-white">Why Choose MediCarePlus?</h2>
-            <p className="text-slate-600 dark:text-slate-400">We are dedicated to providing the best medical and healthcare services to our patients.</p>
+      <section className="py-24 bg-slate-50 dark:bg-slate-950 relative overflow-hidden">
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="text-center max-w-2xl mx-auto mb-20">
+            <h2 className="text-4xl md:text-5xl font-heading font-bold mb-6 text-slate-900 dark:text-white leading-tight">Why Choose MediCarePlus?</h2>
+            <p className="text-lg text-slate-600 dark:text-slate-400">We combine cutting-edge technology with compassionate care to ensure you get the best medical attention.</p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-10">
             {[
               {
                 icon: <HeartPulse className="w-10 h-10 text-primary" />,
                 title: "Advanced Care",
-                desc: "Using the latest technology for diagnosis and treatment."
+                desc: "Equipped with state-of-the-art diagnostic and surgical technology for precise treatments.",
+                accent: "bg-blue-500"
               },
               {
                 icon: <Activity className="w-10 h-10 text-secondary" />,
                 title: "Expert Doctors",
-                desc: "Highly qualified doctors with years of experience."
+                desc: "Our board-certified specialists bring decades of international experience to your care.",
+                accent: "bg-teal-500"
               },
               {
                 icon: <Clock className="w-10 h-10 text-blue-500" />,
-                title: "24/7 Emergency",
-                desc: "Round-the-clock support for any medical emergencies."
+                title: "24/7 Support",
+                desc: "Immediate medical response and emergency care available whenever you need it.",
+                accent: "bg-blue-400"
               }
             ].map((feature, idx) => (
               <motion.div
                 key={idx}
-                whileHover={{ y: -5 }}
-                className="bg-white dark:bg-slate-900 p-8 rounded-2xl shadow-lg shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800 hover:border-primary/20 transition-all"
+                whileHover={{ y: -10 }}
+                className="bg-white dark:bg-slate-900 p-10 rounded-[2.5rem] shadow-xl shadow-slate-200/40 dark:shadow-none border border-slate-100 dark:border-slate-800/50 hover:border-primary/30 transition-all duration-500 group"
               >
-                <div className="mb-6 bg-slate-50 dark:bg-slate-800 w-20 h-20 rounded-2xl flex items-center justify-center">
+                <div className="mb-8 bg-slate-50 dark:bg-slate-800/50 w-24 h-24 rounded-3xl flex items-center justify-center group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
                   {feature.icon}
                 </div>
-                <h3 className="text-xl font-bold mb-3 text-slate-900 dark:text-white">{feature.title}</h3>
-                <p className="text-slate-500 dark:text-slate-400 leading-relaxed">{feature.desc}</p>
+                <h3 className="text-2xl font-bold mb-4 text-slate-900 dark:text-white">{feature.title}</h3>
+                <p className="text-slate-500 dark:text-slate-400 leading-relaxed text-lg">{feature.desc}</p>
               </motion.div>
             ))}
           </div>
