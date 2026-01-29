@@ -90,16 +90,16 @@ export default function Services() {
 
   return (
     <MainLayout>
-      <section className="bg-slate-50 py-20">
+      <section className="bg-slate-50 dark:bg-slate-900 py-20">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <h1 className="text-4xl md:text-5xl font-heading font-bold mb-6 text-slate-900">Medical Services</h1>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+          <h1 className="text-4xl md:text-5xl font-heading font-bold mb-6 text-slate-900 dark:text-white">Medical Services</h1>
+          <p className="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
             We offer a wide range of medical services to cater to your specific health needs using state-of-the-art technology.
           </p>
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-20 dark:bg-slate-950">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service, idx) => (
@@ -110,18 +110,18 @@ export default function Services() {
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1 }}
                 whileHover={{ y: -5 }}
-                className="bg-white rounded-2xl p-8 border border-slate-100 shadow-lg shadow-slate-200/50 hover:border-primary/30 transition-all group"
+                className="bg-white dark:bg-slate-900 rounded-2xl p-8 border border-slate-100 dark:border-slate-800 shadow-lg shadow-slate-200/50 dark:shadow-none hover:border-primary/30 transition-all group"
               >
                 <div className={`${service.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform`}>
                   {service.icon}
                 </div>
-                <h3 className="text-xl font-bold mb-3">{service.title}</h3>
-                <p className="text-slate-500 leading-relaxed mb-6">
+                <h3 className="text-xl font-bold mb-3 dark:text-white">{service.title}</h3>
+                <p className="text-slate-500 dark:text-slate-400 leading-relaxed mb-6">
                   {service.desc}
                 </p>
                 <button 
                   onClick={() => setSelectedService(service)}
-                  className="text-primary font-semibold text-sm hover:underline"
+                  className="text-primary dark:text-blue-400 font-semibold text-sm hover:underline"
                 >
                   Learn more &rarr;
                 </button>
