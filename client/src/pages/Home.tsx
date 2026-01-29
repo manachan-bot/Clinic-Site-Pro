@@ -148,40 +148,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                icon: <HeartPulse className="w-10 h-10 text-primary" />,
-                title: "Advanced Care",
-                desc: "Using the latest technology for diagnosis and treatment."
-              },
-              {
-                icon: <Activity className="w-10 h-10 text-secondary" />,
-                title: "Expert Doctors",
-                desc: "Highly qualified doctors with years of experience."
-              },
-              {
-                icon: <Clock className="w-10 h-10 text-blue-500" />,
-                title: "24/7 Emergency",
-                desc: "Round-the-clock support for any medical emergencies."
-              }
-            ].map((feature, idx) => (
-              <motion.div
-                key={idx}
-                whileHover={{ y: -5 }}
-                className="bg-white p-8 rounded-2xl shadow-lg shadow-slate-200/50 border border-slate-100 hover:border-primary/20 transition-all"
-              >
-                <div className="mb-6 bg-slate-50 w-20 h-20 rounded-2xl flex items-center justify-center">
-                  {feature.icon}
-                </div>
-                <h3 className="text-xl font-bold mb-3">{feature.title}</h3>
-                <p className="text-slate-500 leading-relaxed">{feature.desc}</p>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
       
       {/* CTA Section */}
       <section className="py-24 bg-primary dark:bg-blue-600 text-white overflow-hidden relative">
